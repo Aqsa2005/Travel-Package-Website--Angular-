@@ -1,0 +1,60 @@
+/* Navbar */
+
+.navbar{
+    background-color: white !important;
+    padding: 12px 50px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.08);
+}
+
+/* Brand */
+
+.navbar-brand{
+    font-size: 30px;
+    font-weight: bold;
+    color: #1d2b64 !important;
+}
+
+.navbar-brand::after{
+    content: "Nest";
+    color: #ff7a00;
+}
+
+/* Center Navigation */
+
+.navbar-nav{
+    margin: auto;
+}
+
+.nav-item{
+    margin: 0 15px;
+}
+
+.nav-link{
+    color: #1d2b64 !important;
+    font-size: 16px;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #ff7a00 !important;
+}
+
+/* Active Link */
+
+.nav-link.active{
+    color: #ff7a00 !important;
+}
+
+.nav-link.active::after{
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: #ff7a00;
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+}
+

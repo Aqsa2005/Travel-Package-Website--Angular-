@@ -1,0 +1,13 @@
+footer a:hover {
+    color: orange !important;
+    transition: 0.3s;
+}
+
+footer p,
+footer li {
+    font-size: 15px;
+}
+
+footer h5 {
+    margin-bottom: 15px;
+}

@@ -1,0 +1,12 @@
+.container{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.row{
+    align-items: flex-start;
+}
+
+.col{
+    padding: 20px;
+}

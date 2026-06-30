@@ -1,0 +1,51 @@
+<div class="container mt-5" *ngIf="package">
+
+  <div class="row">
+
+    <div class="col-lg-6">
+      <img [src]="package.image" class="img-fluid package-img">
+    </div>
+
+    <div class="col-lg-6">
+
+      <h1>{{package.title}}</h1>
+
+      <h5 class="location">
+        📍 {{package.location}}
+      </h5>
+
+      <h2 class="price">
+        ₹ {{package.price}}
+      </h2>
+
+      <h5>
+        🕒 {{package.description}}
+      </h5>
+
+      <hr>
+
+      <h4>Overview</h4>
+
+      <p>
+        {{package.overview}}
+      </p>
+
+      <hr>
+
+      <h4>Package Includes</h4>
+
+      <ul>
+        <li *ngFor="let item of package.includes">
+          ✔ {{item}}
+        </li>
+      </ul>
+
+      <button class="book-btn">
+        Book This Package
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
