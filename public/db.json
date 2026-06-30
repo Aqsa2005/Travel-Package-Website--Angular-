@@ -1,0 +1,384 @@
+{
+  "packages": [
+    {
+  "id": 1,
+  "title": "Dubai",
+  "image": "dubai.png",
+  "price": 65000,
+  "description": "5 Days / 4 Nights",
+  "location": "Dubai, UAE",
+  
+  "overview": "Experience the luxury of Dubai with Burj Khalifa, Desert Safari, Dubai Marina Cruise, Miracle Garden and world-class shopping. This package offers the perfect blend of adventure, relaxation and entertainment.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "Desert Safari",
+    "Dubai City Tour",
+    "Marina Cruise Dinner"
+  ]
+    },
+    {
+        "id": 2,
+  "title": "Goa",
+  "image": "goa.png",
+  "price": 18000,
+  "description": "4 Days / 3 Nights",
+  "location": "Goa, India",
+  "rating": 4.7,
+  "overview": "Enjoy the vibrant beaches, thrilling water sports, lively nightlife, Portuguese architecture, and delicious seafood of Goa. This package is perfect for families, couples, and friends looking for a relaxing beach vacation.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "3 Star Beach Resort Stay",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "North Goa Sightseeing Tour",
+    "South Goa Sightseeing Tour",
+    "Evening Cruise on Mandovi River"
+  ]
+    },
+    {
+      "id": 3,
+  "title": "Kerala Backwaters",
+  "image": "kerala.png",
+  "price": 22000,
+  "description": "2 Days / 1 Night",
+  "location": "Alappuzha, Kerala, India",
+  "rating": 4.8,
+  "overview": "Relax amidst the serene backwaters of Kerala with a luxurious houseboat stay. Experience lush green landscapes, authentic Kerala cuisine, peaceful village life, and breathtaking sunsets. A perfect getaway for nature lovers and couples.",
+  "includes": [
+    "Luxury Resort Stay ",
+    "Welcome Drink",
+    "Lunch, Dinner & Breakfast",
+    "Backwater Cruise",
+    "Sightseeing",
+    "Pickup & Drop",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+     "id": 4,
+  "title": "Maldives",
+  "image": "maldives.png",
+  "price": 85000,
+  "description": "6 Days / 5 Nights",
+  "location": "Malé, Maldives",
+  "rating": 4.9,
+  "overview": "Escape to the tropical paradise of the Maldives with crystal-clear waters, luxurious overwater villas, white sandy beaches, and exciting water activities. Perfect for honeymooners, families, and luxury travelers.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "5 Star Water Villa Stay",
+    "Daily Breakfast & Dinner",
+    "Airport Speedboat Transfers",
+    "Snorkeling Experience",
+    "Island Hopping Tour",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+       "id": 5,
+  "title": "Kashmir",
+  "image": "kashmir.png",
+  "price": 30000,
+  "description": "5 Days / 4 Nights",
+  "location": "Srinagar, Jammu & Kashmir, India",
+  "rating": 4.8,
+  "overview": "Discover the breathtaking beauty of Kashmir, often called 'Paradise on Earth'. Enjoy peaceful shikara rides on Dal Lake, visit the famous Mughal Gardens, explore Gulmarg's snow-covered mountains, and experience the rich culture and cuisine of Kashmir.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast & Dinner",
+    "Airport Pickup & Drop",
+    "Shikara Ride on Dal Lake",
+    "Gulmarg Sightseeing",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 6,
+  "title": "Singapore",
+  "image": "singapore.png",
+  "price": 60000,
+  "description": "4 Days / 3 Nights",
+  "location": "Singapore",
+  "rating": 4.8,
+  "overview": "Discover the modern city of Singapore with its iconic Marina Bay Sands, Gardens by the Bay, Sentosa Island, Universal Studios, and vibrant shopping streets. This package offers the perfect mix of adventure, entertainment, and luxury.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "Singapore City Tour",
+    "Sentosa Island Visit",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 7,
+  "title": "Thailand",
+  "image": "thailand.png",
+  "price": 25000,
+  "description": "3 Days / 2 Nights",
+  "location": "Bangkok & Pattaya, Thailand",
+  "rating": 4.7,
+  "overview": "Experience the vibrant culture of Thailand with beautiful beaches, exciting nightlife, ancient temples, floating markets, and delicious Thai cuisine. Enjoy a memorable vacation filled with adventure and relaxation.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "3 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "Bangkok City Tour",
+    "Coral Island Tour",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 8,
+  "title": "UK, Europe",
+  "image": "uk.png",
+  "price": 160000,
+  "description": "5 Days / 4 Nights",
+  "location": "London, Paris & Brussels",
+  "rating": 4.9,
+  "overview": "Explore the best of Europe with visits to London, Paris, and Brussels. Experience iconic landmarks such as the Eiffel Tower, Big Ben, Buckingham Palace, and enjoy Europe's rich history, culture, shopping, and delicious cuisine.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport & City Transfers",
+    "London City Tour",
+    "Paris Sightseeing",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+       "id": 9,
+  "title": "Rajasthan",
+  "image": "rajasthan.png",
+  "price": 30000,
+  "description": "4 Days / 3 Nights",
+  "location": "Jaipur, Rajasthan, India",
+  "rating": 4.7,
+  "overview": "Experience the royal heritage of Rajasthan by exploring magnificent forts, grand palaces, colorful markets, traditional folk performances, and authentic Rajasthani cuisine. A perfect destination for history and culture lovers.",
+  "includes": [
+    "Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport/Railway Station Pickup & Drop",
+    "Jaipur City Tour",
+    "Amber Fort Visit",
+    "Local Shopping Tour",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 10,
+  "title": "Australia",
+  "image": "aus.png",
+  "price": 52000,
+  "description": "5 Days / 4 Nights",
+  "location": "Sydney & Melbourne, Australia",
+  "rating": 4.8,
+  "overview": "Explore the beauty of Australia with visits to the iconic Sydney Opera House, Harbour Bridge, Bondi Beach, and Melbourne's vibrant streets. Enjoy stunning coastal views, wildlife experiences, and unforgettable city attractions.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "Sydney City Tour",
+    "Blue Mountains Excursion",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 11,
+  "title": "Bali",
+  "image": "bali.png",
+  "price": 40000,
+  "description": "4 Days / 5 Nights",
+  "location": "Bali, Indonesia",
+  "rating": 4.9,
+  "overview": "Experience the tropical paradise of Bali with its beautiful beaches, ancient temples, lush rice terraces, waterfalls, and vibrant culture. Perfect for honeymooners, families, and adventure seekers.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Resort Accommodation",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "Ubud & Kintamani Tour",
+    "Tanah Lot Temple Visit",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+     "id": 12,
+  "title": "Germany",
+  "image": "germany.png",
+  "price": 145000,
+  "description": "7 Days / 6 Nights",
+  "location": "Berlin & Munich, Germany",
+  "rating": 4.8,
+  "overview": "Discover Germany's rich history, magnificent castles, beautiful countryside, and modern cities. Visit Berlin's famous landmarks, Munich's cultural attractions, and experience authentic German cuisine and traditions.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Transfers",
+    "Berlin City Tour",
+    "Munich Sightseeing",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 13,
+  "title": "Switzerland",
+  "image": "switzerland.png",
+  "price": 185000,
+  "description": "8 Days / 7 Nights",
+  "location": "Zurich, Lucerne & Interlaken, Switzerland",
+  "rating": 4.9,
+  "overview": "Experience the breathtaking beauty of Switzerland with its snow-capped Alps, crystal-clear lakes, charming villages, and scenic train journeys. Visit iconic destinations like Mount Titlis, Jungfraujoch, and enjoy unforgettable landscapes.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Transfers",
+    "Mount Titlis Excursion",
+    "Jungfraujoch Tour",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 14,
+  "title": "London",
+  "image": "london.png",
+  "price": 155000,
+  "description": "6 Days / 5 Nights",
+  "location": "London, United Kingdom",
+  "rating": 4.8,
+  "overview": "Explore the historic and vibrant city of London. Visit Buckingham Palace, Big Ben, Tower Bridge, the London Eye, and enjoy world-class shopping, museums, and cultural attractions.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "London City Tour",
+    "Thames River Cruise",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 15,
+  "title": "Japan",
+  "image": "japan.png",
+  "price": 165000,
+  "description": "7 Days / 6 Nights",
+  "location": "Tokyo, Kyoto & Osaka, Japan",
+  "rating": 4.9,
+  "overview": "Discover the perfect blend of tradition and technology in Japan. Explore ancient temples, cherry blossom gardens, Mount Fuji, bustling Tokyo, Kyoto's cultural heritage, and Osaka's vibrant nightlife.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Transfers",
+    "Tokyo City Tour",
+    "Mount Fuji Excursion",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+       "id": 16,
+  "title": "USA",
+  "image": "usa.png",
+  "price": 185000,
+  "description": "12 Days / 11 Nights",
+  "location": "New York, Washington D.C. & Las Vegas, USA",
+  "rating": 4.9,
+  "overview": "Experience the best of the United States by exploring the vibrant streets of New York, the historic landmarks of Washington D.C., and the exciting nightlife of Las Vegas. Enjoy world-famous attractions, shopping, entertainment, and unforgettable adventures.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Transfers",
+    "New York City Tour",
+    "Statue of Liberty Visit",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 17,
+  "title": "Nepal",
+  "image": "nepal.png",
+  "price": 28000,
+  "description": "5 Days / 4 Nights",
+  "location": "Kathmandu & Pokhara, Nepal",
+  "rating": 4.7,
+  "overview": "Discover the natural beauty and spiritual heritage of Nepal. Visit ancient temples, breathtaking Himalayan viewpoints, peaceful lakes, and experience the warm hospitality and rich culture of this beautiful country.",
+  "includes": [
+    "Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Pickup & Drop",
+    "Kathmandu Sightseeing",
+    "Pokhara City Tour",
+    "Mountain View Excursion",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+       "id": 18,
+  "title": "Munnar",
+  "image": "munnar.png",
+  "price": 15000,
+  "description": "3 Days / 2 Nights",
+  "location": "Munnar, Kerala, India",
+  "rating": 4.8,
+  "overview": "Escape to the scenic hill station of Munnar, famous for its lush tea plantations, waterfalls, cool climate, and breathtaking mountain views. A perfect destination for nature lovers and honeymoon couples.",
+  "includes": [
+    "Hotel Accommodation",
+    "Daily Breakfast",
+    "Tea Garden Visit",
+    "Mattupetty Dam Tour",
+    "Echo Point Visit",
+    "Pickup & Drop",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 19,
+  "title": "Russia",
+  "image": "russia.png",
+  "price": 168000,
+  "description": "5 Days / 4 Nights",
+  "location": "Moscow & Saint Petersburg, Russia",
+  "rating": 4.8,
+  "overview": "Explore the rich history and magnificent architecture of Russia. Visit Red Square, the Kremlin, Saint Basil's Cathedral, and enjoy the cultural beauty of Saint Petersburg with its world-famous museums and palaces.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "4 Star Hotel Accommodation",
+    "Daily Breakfast",
+    "Airport Transfers",
+    "Moscow City Tour",
+    "Saint Petersburg Sightseeing",
+    "24/7 Travel Assistance"
+  ]
+    },
+    {
+      "id": 20,
+  "title": "Lakshadweep",
+  "image": "lakshadweep.png",
+  "price": 58000,
+  "description": "5 Days / 4 Nights",
+  "location": "Lakshadweep Islands, India",
+  "rating": 4.9,
+  "overview": "Relax in the pristine beauty of Lakshadweep with crystal-clear lagoons, white sandy beaches, colorful coral reefs, and exciting water sports. A perfect destination for beach lovers and adventure seekers.",
+  "includes": [
+    "Round Trip Flight Tickets",
+    "Beach Resort Accommodation",
+    "Daily Breakfast",
+    "Airport & Boat Transfers",
+    "Snorkeling Experience",
+    "Island Sightseeing",
+    "24/7 Travel Assistance"
+  ]
+    }
+  ]
+}
